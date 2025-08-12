@@ -1,0 +1,18 @@
+# Compiled source files
+*.out
+*.o
+*.obj
+*.exe
+
+# VS Code settings folder
+.vscode/
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Debug files
+*.stackdump
+
+# Windows files
+Thumbs.db
